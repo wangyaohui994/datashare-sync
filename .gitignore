@@ -1,0 +1,12 @@
+config.json
+logs/
+__pycache__/
+*.pyc
+.vscode/
+PATH_MACHINE_BACKUP.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/

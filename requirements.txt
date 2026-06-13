@@ -1,0 +1,2 @@
+# This project currently uses only the Python standard library.
+# Install rclone and/or rsync separately; see README.md and scripts/.

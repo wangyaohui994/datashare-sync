@@ -1,0 +1,28 @@
+{
+  "uploader": {
+    "name": "Your Name",
+    "institution": "Your Institution"
+  },
+  "sync_jobs": [
+    {
+      "name": "project-a",
+      "local": "C:/Users/your-name/data/project-a",
+      "remote": "Z:/Shared/project-a"
+    }
+  ],
+  "sync": {
+    "tool": "rsync",
+    "rsync_path": "rsync",
+    "delete_extra_files": false,
+    "interval_minutes": 30,
+    "write_manifest": true,
+    "verbose": true,
+    "exclude": [
+      ".DS_Store",
+      "Thumbs.db",
+      "~$*"
+    ],
+    "extra_args": [],
+    "log_file": "logs/datashare-sync.jsonl"
+  }
+}

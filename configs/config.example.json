@@ -1,0 +1,30 @@
+{
+  "uploader": {
+    "name": "Your Name",
+    "institution": "Your Institution"
+  },
+  "sync_jobs": [
+    {
+      "name": "project-a",
+      "local": "C:/Users/your-name/data/project-a",
+      "remote": "datashare:Shared/project-a"
+    }
+  ],
+  "sync": {
+    "tool": "rclone",
+    "rclone_path": "rclone",
+    "webdav_user": "YOUR_ZIH_USERNAME",
+    "mode": "copy",
+    "interval_minutes": 30,
+    "write_manifest": true,
+    "open_browser_on_auth_error": true,
+    "verbose": true,
+    "exclude": [
+      ".DS_Store",
+      "Thumbs.db",
+      "~$*"
+    ],
+    "extra_args": [],
+    "log_file": "logs/datashare-sync.jsonl"
+  }
+}
